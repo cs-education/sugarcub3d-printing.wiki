@@ -7,3 +7,7 @@
 ### [SketchUp](http://www.sketchup.com/)
 
 ### [OctoPi](http://octoprint.org/download/)
+
+### [Postman](https://www.getpostman.com/)
+
+### Python, Shell Scripting
