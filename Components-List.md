@@ -1,4 +1,4 @@
-# Materials List
+# Components List
 
 ### Ultimaker 2 Extended 
 _Modified to work with Discov3ry_
