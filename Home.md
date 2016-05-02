@@ -1,3 +1,11 @@
-Welcome to the sugarcub3d-printing wiki!
+Han Chen, Anurag Choudhary, Sukeerthi Khadri, David Naber, and William Xie
 
-Under construction
+Sponsored by Professor Lawrence Angrave
+
+***
+
+###### What if you could eat your major?
+
+***Sugarcub3d*** is an application that teaches kids programming and computer science concepts through a reward-based system. The motivation behind this project is to get kids interested in programming while also showing off the CS@ILLINOIS brand.
+
+This wiki is under construction.
