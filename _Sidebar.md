@@ -6,6 +6,6 @@ SUGARCUB3D Printer Guide
 - [[Software List]]
 - [[Generating the Models]] 
 - [[Setting Up The Printer]]  
-- [[Operating the Printer]] 
+- [[Operating The Printer]] 
 - [[Troubleshooting]] 
 - [[Helpful Links]] 
