@@ -8,7 +8,7 @@ Slicing software to convert .stl to .gcode
 Free CAD software that lets you create models using their programming language
 
 ### [SketchUp](http://www.sketchup.com/)
-Simple to use and free CAD software
+Free and simple CAD software
 
 ### [OctoPi](http://octoprint.org/download/)
 Raspbian-based distribution outfitted with OctoPrint right out of the box
