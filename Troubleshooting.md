@@ -2,7 +2,7 @@
 
 ##### The Raspberry Pi is not connecting to wifi
 
-##### "503 Service Unavailable. No server is available to handle this request." when trying to go to octopi.local
+##### "503 Service Unavailable. No server is available to handle this request." for octopi.local
 
 ##### Connection timed out when trying to connect to octopi.local
 
