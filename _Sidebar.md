@@ -5,6 +5,7 @@ SUGARCUB3D Printer Guide
 - [[Components List]]
 - [[Software List]]
 - [[Generating the Models]] 
+- [[Setting Up OctoPrint]]
 - [[Setting Up The Printer]]  
 - [[Operating The Printer]] 
 - [[Troubleshooting]] 
