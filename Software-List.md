@@ -16,4 +16,6 @@ Raspbian-based distribution outfitted with OctoPrint right out of the box
 ### [Postman](https://www.getpostman.com/)
 Client that makes it easy to work with API calls. This is useful for interacting with OctoPrint.
 
-##### Python, RepRap G-Code, Shell Scripting
+### Other
+
+Python, RepRap G-Code, Shell Scripting
