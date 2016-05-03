@@ -8,10 +8,6 @@
 
 ##### API calls and requests are not going through to OctoPrint
 
-# Model Generation
-
-##### Your Troubleshooting Here!
-
 # Printer
 
 ##### Nothing is coming out of the nozzle
