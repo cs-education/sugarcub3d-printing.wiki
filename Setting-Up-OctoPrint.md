@@ -10,7 +10,7 @@ We used a first generation Raspberry Pi Model B outfitted with a Wi-Pi wireless 
 
 [Download and install OctoPi](http://octoprint.org/download/) onto the SD card of the Raspberry Pi.
 
-We used OctoPi v0.10 and OctoPrint v1.2.7
+We used OctoPi v0.10 and OctoPrint v1.2.7. Later versions of OctoPi and OctoPrint should work in nearly the same manner.
 
 ## Setting Up Network Connectivity
 
