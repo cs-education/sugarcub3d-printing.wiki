@@ -22,7 +22,9 @@ Where the “command”: “select” tells OctoPrint to find the gcode file spe
 Some examples of the printing process:
 
 An Early Test of Printing Cupcake Frosting on an Oreo
+
 https://www.youtube.com/watch?v=SWbs7Qv8N7U
 
 Printing Cake Frosting in Front of Kids at Engineering Open House 2016
+
 https://www.youtube.com/watch?v=DnCzpvsQ3CA
