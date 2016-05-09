@@ -8,7 +8,7 @@ In order to get the Ultimaker 2 Extended and Discov3ry paste extruder ready to p
 
 ### Helpful Links
 
-[Discov3ry Setup](https://www.youtube.com/watch?v=zxPCU7KFcmU)
+[Discov3ry Setup](https://www.youtube.com/watch?v=zxPCU7KFcmU) (If only they had this video when we started!)
 
 [Discovery Quick User Guide](https://www.youtube.com/watch?v=wmzpnLXuEeY)
 
