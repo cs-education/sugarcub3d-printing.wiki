@@ -8,4 +8,4 @@ Sponsored by Professor Lawrence Angrave
 
 ***Sugarcub3d*** is an application that teaches kids programming and computer science concepts through a reward-based system. The motivation behind this project is to get kids interested in programming while also showing off the CS@ILLINOIS brand.
 
-This wiki is under construction.
+Use the sidebar to the right to navigate.
