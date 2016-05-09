@@ -35,6 +35,14 @@ Make sure the OctoPrint server is online. Restart the Raspberry Pi or manually s
 
 #### Nothing is coming out of the nozzle
 
+There may be an air bubble in the tube depending on your edible material. Wait a few minutes (run a few prints) for the air bubble to pass.
+
+There may be a small, hardened piece of edible material blocking the nozzle. Use a needle or something similar to push into the nozzle to loosen it. You may also switch out the nozzle with a new one without needing to re-prime the tube.
+
+If you just refilled or changed materials in the syringe, you will need to propagate pressure through the tube again by re-priming the tube.
+
+Be aware of any signs that the Discov3ry is struggling to generate enough force to push material through the tube. Signs of this can include the syringe bending or collapsing under pressure, the tube connected to the syringe popping off its luer lock, grinding sounds from the Discov3ry, or the material not moving at all through the tube despite the Discov3ry applying a lot of force over time.
+
 #### The material is taking a long time to prime through the tube
 
 Depending on the viscosity of the material, it may take a while for the tube to be primed. If there is no movement after 10 minutes, then most likely the Discov3ry is not pushing the syringe up correctly.
@@ -49,8 +57,20 @@ We believe this is the alarm sound for when the Discov3ry is overheating. Cancel
 
 #### The prints are coming out very thin
 
+Usually the first print after priming the nozzle comes out thin because the flow rate is still increasing. After priming the tube, the first couple of prints should be used to reach that steady flow rate.
+
+You might need to adjust the slicing configuration for your model. Perhaps raise the print density or slow the nozzle speed.
+
 #### The prints are coming out too thick
+
+You will need to adjust the slicing configuration for your model. Perhaps lower the print density or increase the nozzle speed.
 
 #### The prints are not coming out as expected 
 
+This mostly points towards your slicing configuration. [This was our slicing configuration for cake frosting](https://github.com/cs-education/sugarcub3d-printing/blob/master/config.ini). You may need to make many adjustments to various aspects such as the fill density, the first layer, and speeds. 
+
+You may also want to consider your edible material and compare it with your intended print. Is it able to withstand the complexity of the print? Some paste materials cannot hold its shape or tend to glob together.
+
 #### The material continuously flows out the nozzle despite not being in a printing state
+
+This is intended as the Discov3ry is applying and maintaining constant pressure into the tube. To avoid major messes and tedious cleanup, put down some wax paper or paper towels to catch the flowing material in a non-print state.
