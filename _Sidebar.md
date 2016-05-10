@@ -9,4 +9,4 @@ SUGARCUB3D Printer Guide
 - [[Setting Up The Printer]]  
 - [[Operating The Printer]] 
 - [[Troubleshooting]] 
-- [[Helpful Links]] 
+- [[Other Helpful Links]] 
